@@ -1,0 +1,243 @@
+(integral) masha@MashaPC:/mnt/x/New folder$ python sweep_binning.py config.yaml
+=== Rebinning sweep over ['x47_20bins', 'x20_47bins', 'x10_94bins', 'x5_188bins', 'x2_470bins', 'x1_940bins', 'baseline_all_bins'] ===
+(first 12 clusters, n_channels=20, n_live_points=700)
+
+--- x47_20bins ---
+--- size-4 batch (clusters: 3) -> sweep_bin_x47_20bins_size4_batch0 ---
+[rebin] 940 native bins in [30.0, 500.0] keV -> 20 bins (factor 47, edges 30.00-500.00 keV)
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00064524 -1.3e-05 +1.4e-05
+    DERIVED N(40keV): 0.004644 -5.5e-05 +5.6e-05
+    DERIVED N(300keV): 5.8145e-05 -4e-06 +3.5e-06
+    DERIVED photon index @40keV: -2.0212 -0.12 +0.11
+    DERIVED photon index @100keV: -2.186 -0.055 +0.038
+    DERIVED photon index @300keV: -2.1864 -0.06 +0.038
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.7999e-08 -7.5e-10 +6.9e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x47_20bins_size4_batch1 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00072402 -1.7e-05 +1.3e-05
+    DERIVED N(40keV): 0.0045185 -4.5e-05 +4.6e-05
+    DERIVED N(300keV): 6.7006e-05 -5.3e-06 +7e-06
+    DERIVED photon index @40keV: -1.9423 -0.028 +0.032
+    DERIVED photon index @100keV: -2.0557 -0.027 +0.027
+    DERIVED photon index @300keV: -2.3367 -0.15 +0.28
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 3.0461e-08 -8.8e-10 +9.9e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x47_20bins_size4_batch2 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00069581 -2.1e-05 +2e-05
+    DERIVED N(40keV): 0.0046081 -6.3e-05 +6.8e-05
+    DERIVED N(300keV): 5.3907e-05 -7.3e-06 +7.7e-06
+    DERIVED photon index @40keV: -1.9112 -0.07 +0.14
+    DERIVED photon index @100keV: -2.2046 -0.091 +0.061
+    DERIVED photon index @300keV: -2.3571 -0.4 +0.16
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8147e-08 -1.1e-09 +1.2e-09
+--- size-4 batch (clusters: 3) -> sweep_bin_x47_20bins_size4_batch3 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00070765 -3.2e-05 +3.2e-05
+    DERIVED N(40keV): 0.0048194 -0.00011 +0.00012
+    DERIVED N(300keV): 6.2723e-05 -1e-05 +8e-06
+    DERIVED photon index @40keV: -1.9631 -0.11 +0.13
+    DERIVED photon index @100keV: -2.1629 -0.091 +0.07
+    DERIVED photon index @300keV: -2.1916 -0.3 +0.089
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 3.0016e-08 -1.8e-09 +1.6e-09
+Crab K:
+Crab alpha:
+Crab xp:
+Crab beta:
+  done in 24.2 min
+
+--- x20_47bins ---
+--- size-4 batch (clusters: 3) -> sweep_bin_x20_47bins_size4_batch0 ---
+[rebin] 940 native bins in [30.0, 500.0] keV -> 47 bins (factor 20, edges 30.00-500.00 keV)
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00065041 -1.2e-05 +1.2e-05
+    DERIVED N(40keV): 0.0047074 -4.7e-05 +5e-05
+    DERIVED N(300keV): 5.9682e-05 -3.5e-06 +2.8e-06
+    DERIVED photon index @40keV: -2.1241 -0.043 +0.092
+    DERIVED photon index @100keV: -2.1713 -0.043 +0.027
+    DERIVED photon index @300keV: -2.1713 -0.044 +0.027
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8423e-08 -6.8e-10 +6.2e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x20_47bins_size4_batch1 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.0006948 -9.4e-06 +1e-05
+    DERIVED N(40keV): 0.0046036 -3.7e-05 +3.8e-05
+    DERIVED N(300keV): 7.1796e-05 -2.4e-06 +2.3e-06
+    DERIVED photon index @40keV: -2.0597 -0.02 +0.022
+    DERIVED photon index @100keV: -2.0649 -0.019 +0.017
+    DERIVED photon index @300keV: -2.065 -0.02 +0.017
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 3.0913e-08 -5.3e-10 +5.1e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x20_47bins_size4_batch2 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.0006768 -1.8e-05 +1.9e-05
+    DERIVED N(40keV): 0.0046951 -5.1e-05 +5.4e-05
+    DERIVED N(300keV): 5.5222e-05 -9.6e-06 +8.3e-06
+    DERIVED photon index @40keV: -2.0134 -0.088 +0.036
+    DERIVED photon index @100keV: -2.1955 -0.064 +0.056
+    DERIVED photon index @300keV: -2.281 -0.51 +0.14
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8161e-08 -1.4e-09 +1.3e-09
+--- size-4 batch (clusters: 3) -> sweep_bin_x20_47bins_size4_batch3 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00071028 -2.9e-05 +2.8e-05
+    DERIVED N(40keV): 0.004811 -9.7e-05 +0.0001
+    DERIVED N(300keV): 6.1481e-05 -1.2e-05 +9.2e-06
+    DERIVED photon index @40keV: -1.9829 -0.085 +0.066
+    DERIVED photon index @100keV: -2.1602 -0.086 +0.067
+    DERIVED photon index @300keV: -2.2137 -0.48 +0.11
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.9835e-08 -1.9e-09 +1.6e-09
+Crab K:
+Crab alpha:
+Crab xp:
+Crab beta:
+  done in 27.7 min
+
+--- x10_94bins ---
+--- size-4 batch (clusters: 3) -> sweep_bin_x10_94bins_size4_batch0 ---
+[rebin] 940 native bins in [30.0, 500.0] keV -> 94 bins (factor 10, edges 30.00-500.00 keV)
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00064956 -1.2e-05 +1.2e-05
+    DERIVED N(40keV): 0.0047193 -4.8e-05 +5e-05
+    DERIVED N(300keV): 5.916e-05 -3.3e-06 +2.9e-06
+    DERIVED photon index @40keV: -2.0976 -0.065 +0.073
+    DERIVED photon index @100keV: -2.1778 -0.04 +0.029
+    DERIVED photon index @300keV: -2.1778 -0.041 +0.029
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8338e-08 -6.3e-10 +6.1e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x10_94bins_size4_batch1 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00069636 -1e-05 +1e-05
+    DERIVED N(40keV): 0.0045864 -3.6e-05 +3.7e-05
+    DERIVED N(300keV): 7.2147e-05 -2.5e-06 +2.5e-06
+    DERIVED photon index @40keV: -2.0506 -0.02 +0.031
+    DERIVED photon index @100keV: -2.0611 -0.02 +0.018
+    DERIVED photon index @300keV: -2.0612 -0.021 +0.018
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 3.0951e-08 -5.4e-10 +5.5e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x10_94bins_size4_batch2 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00067862 -1.8e-05 +1.8e-05
+    DERIVED N(40keV): 0.0046831 -5.2e-05 +5.5e-05
+    DERIVED N(300keV): 5.7452e-05 -1.1e-05 +7.9e-06
+    DERIVED photon index @40keV: -2.0183 -0.094 +0.033
+    DERIVED photon index @100keV: -2.177 -0.06 +0.055
+    DERIVED photon index @300keV: -2.2359 -0.53 +0.11
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8446e-08 -1.5e-09 +1.3e-09
+--- size-4 batch (clusters: 3) -> sweep_bin_x10_94bins_size4_batch3 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00070452 -2.9e-05 +2.9e-05
+    DERIVED N(40keV): 0.004808 -9.5e-05 +9.9e-05
+    DERIVED N(300keV): 6.0256e-05 -1.1e-05 +8.9e-06
+    DERIVED photon index @40keV: -1.9828 -0.079 +0.064
+    DERIVED photon index @100keV: -2.1719 -0.098 +0.067
+    DERIVED photon index @300keV: -2.2333 -0.45 +0.12
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.95e-08 -1.7e-09 +1.6e-09
+Crab K:
+Crab alpha:
+Crab xp:
+Crab beta:
+  done in 31.8 min
+
+--- x5_188bins ---
+--- size-4 batch (clusters: 3) -> sweep_bin_x5_188bins_size4_batch0 ---
+[rebin] 940 native bins in [30.0, 500.0] keV -> 188 bins (factor 5, edges 30.00-500.00 keV)
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00064853 -1.1e-05 +1.2e-05
+    DERIVED N(40keV): 0.0047165 -5.1e-05 +5.2e-05
+    DERIVED N(300keV): 5.9471e-05 -2.9e-06 +2.7e-06
+    DERIVED photon index @40keV: -2.0762 -0.069 +0.066
+    DERIVED photon index @100keV: -2.1739 -0.032 +0.026
+    DERIVED photon index @300keV: -2.1739 -0.032 +0.026
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8357e-08 -5.9e-10 +6e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x5_188bins_size4_batch1 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00069501 -9.8e-06 +1.1e-05
+    DERIVED N(40keV): 0.0045675 -3.8e-05 +4.2e-05
+    DERIVED N(300keV): 7.2338e-05 -2.9e-06 +2.3e-06
+    DERIVED photon index @40keV: -2.0467 -0.02 +0.042
+    DERIVED photon index @100keV: -2.0585 -0.021 +0.018
+    DERIVED photon index @300keV: -2.0587 -0.023 +0.018
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 3.0916e-08 -5.9e-10 +5.4e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x5_188bins_size4_batch2 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00068556 -1.9e-05 +1.6e-05
+    DERIVED N(40keV): 0.0046711 -5e-05 +5.4e-05
+    DERIVED N(300keV): 5.548e-05 -8.5e-06 +8.9e-06
+    DERIVED photon index @40keV: -2.0012 -0.055 +0.031
+    DERIVED photon index @100keV: -2.1807 -0.05 +0.051
+    DERIVED photon index @300keV: -2.3089 -0.46 +0.17
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8318e-08 -1.2e-09 +1.3e-09
+--- size-4 batch (clusters: 3) -> sweep_bin_x5_188bins_size4_batch3 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.0007037 -2.7e-05 +2.9e-05
+    DERIVED N(40keV): 0.0048086 -9.4e-05 +0.0001
+    DERIVED N(300keV): 5.7981e-05 -9.9e-06 +9e-06
+    DERIVED photon index @40keV: -1.9388 -0.066 +0.095
+    DERIVED photon index @100keV: -2.2043 -0.1 +0.079
+    DERIVED photon index @300keV: -2.2653 -0.37 +0.12
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.9234e-08 -1.6e-09 +1.6e-09
+Crab K:
+Crab alpha:
+Crab xp:
+Crab beta:
+  done in 40.6 min
+
+--- x2_470bins ---
+--- size-4 batch (clusters: 3) -> sweep_bin_x2_470bins_size4_batch0 ---
+[rebin] 940 native bins in [30.0, 500.0] keV -> 470 bins (factor 2, edges 30.00-500.00 keV)
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00065131 -1.1e-05 +1.1e-05
+    DERIVED N(40keV): 0.004715 -5.1e-05 +5.4e-05
+    DERIVED N(300keV): 5.9866e-05 -2.9e-06 +2.7e-06
+    DERIVED photon index @40keV: -2.0665 -0.069 +0.063
+    DERIVED photon index @100keV: -2.1717 -0.03 +0.027
+    DERIVED photon index @300keV: -2.1717 -0.03 +0.027
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8469e-08 -5.9e-10 +5.7e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x2_470bins_size4_batch1 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00069424 -9.8e-06 +1.1e-05
+    DERIVED N(40keV): 0.0045694 -4e-05 +4e-05
+    DERIVED N(300keV): 7.1601e-05 -3e-06 +2.4e-06
+    DERIVED photon index @40keV: -2.0429 -0.024 +0.058
+    DERIVED photon index @100keV: -2.0637 -0.023 +0.019
+    DERIVED photon index @300keV: -2.0642 -0.028 +0.02
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 3.0778e-08 -6.1e-10 +5.3e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x2_470bins_size4_batch2 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00068895 -1.9e-05 +1.6e-05
+    DERIVED N(40keV): 0.0046778 -4.9e-05 +5.4e-05
+    DERIVED N(300keV): 5.1124e-05 -6.5e-06 +9.4e-06
+    DERIVED photon index @40keV: -1.9921 -0.026 +0.032
+    DERIVED photon index @100keV: -2.1981 -0.051 +0.046
+    DERIVED photon index @300keV: -2.5277 -0.35 +0.33
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.7737e-08 -1.1e-09 +1.3e-09
+--- size-4 batch (clusters: 3) -> sweep_bin_x2_470bins_size4_batch3 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00069796 -2.6e-05 +2.9e-05
+    DERIVED N(40keV): 0.0048323 -9.5e-05 +9.8e-05
+    DERIVED N(300keV): 5.9585e-05 -1.1e-05 +8e-06
+    DERIVED photon index @40keV: -1.9357 -0.078 +0.093
+    DERIVED photon index @100keV: -2.2042 -0.11 +0.079
+    DERIVED photon index @300keV: -2.2334 -0.26 +0.098
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.9375e-08 -1.6e-09 +1.5e-09
+Crab K:
+Crab alpha:
+Crab xp:
+Crab beta:
+  done in 65.5 min
+
+--- x1_940bins ---
+--- size-4 batch (clusters: 3) -> sweep_bin_x1_940bins_size4_batch0 ---
+[rebin] 940 native bins in [30.0, 500.0] keV -> 940 bins (factor 1, edges 30.00-500.00 keV)
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00065057 -1e-05 +1.1e-05
+    DERIVED N(40keV): 0.0047089 -5.3e-05 +4.9e-05
+    DERIVED N(300keV): 5.9873e-05 -2.7e-06 +2.7e-06
+    DERIVED photon index @40keV: -2.0751 -0.069 +0.066
+    DERIVED photon index @100keV: -2.17 -0.03 +0.026
+    DERIVED photon index @300keV: -2.17 -0.031 +0.026
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.844e-08 -5.6e-10 +5.8e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x1_940bins_size4_batch1 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00069527 -1e-05 +1.1e-05
+    DERIVED N(40keV): 0.0045639 -3.7e-05 +4.2e-05
+    DERIVED N(300keV): 7.1965e-05 -3e-06 +2.5e-06
+    DERIVED photon index @40keV: -2.0408 -0.024 +0.059
+    DERIVED photon index @100keV: -2.0607 -0.023 +0.019
+    DERIVED photon index @300keV: -2.0612 -0.027 +0.02
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 3.0852e-08 -6.3e-10 +5.4e-10
+--- size-4 batch (clusters: 3) -> sweep_bin_x1_940bins_size4_batch2 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00068727 -1.8e-05 +1.6e-05
+    DERIVED N(40keV): 0.0046744 -5e-05 +5.4e-05
+    DERIVED N(300keV): 5.0976e-05 -6.5e-06 +9.9e-06
+    DERIVED photon index @40keV: -1.9954 -0.026 +0.03
+    DERIVED photon index @100keV: -2.1992 -0.054 +0.048
+    DERIVED photon index @300keV: -2.5046 -0.36 +0.32
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.7702e-08 -1.1e-09 +1.3e-09
+--- size-4 batch (clusters: 3) -> sweep_bin_x1_940bins_size4_batch3 ---
+    DERIVED N(100keV) [ph/cm2/s/keV]: 0.00069748 -2.7e-05 +2.8e-05
+    DERIVED N(40keV): 0.0048254 -9.5e-05 +9.3e-05
+    DERIVED N(300keV): 5.6936e-05 -1e-05 +8.8e-06
+    DERIVED photon index @40keV: -1.9447 -0.065 +0.095
+    DERIVED photon index @100keV: -2.2205 -0.098 +0.082
+    DERIVED photon index @300keV: -2.268 -0.39 +0.11
+    DERIVED energy flux 30-500keV [erg/cm2/s]: 2.8989e-08 -1.6e-09 +1.6e-09
+Crab K:
+Crab alpha:
+Crab xp:
+Crab beta:
+  done in 107.8 min

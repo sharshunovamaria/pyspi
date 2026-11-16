@@ -1,0 +1,45 @@
+source:
+  name: "Crab"
+
+
+model:
+  default: "Band"
+  K: 1.0e-3
+  xp: 100.0
+  alpha: -1.0
+  beta: -2.3
+
+rightascension:
+  default: 83.633
+  ramin:
+  ramax:
+
+declination:
+  default: 22.0145
+  decmin:
+  decmax:
+
+energyrange:
+  default: [30, 500]
+  emin: 20
+  emax: 500
+
+fitting:
+  n_channels: 20
+  n_live_points: 700
+  batch_size: null
+  max_clusters: null
+  only_size: 4
+  rebin:
+    emin: 30
+    emax: 500
+    factor: 10
+
+    
+
+data:
+  base_dir: "/mnt/x/New folder"
+
+output:
+  folder: "results_crab_joint"
+  overwrite: true

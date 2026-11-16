@@ -1,0 +1,47 @@
+sources:
+  - name: Crab                      
+    ra: 83.633
+    dec: 22.0145
+    model: Band
+    parameters: {K: 1.0e-3, xp: 100.0, alpha: -1.0, beta: -2.3}
+
+
+  - name: A0535p262                 #1A 0535+262, about 4.4 deg from the Crab
+    ra: 84.727
+    dec: 26.316
+    model: Cutoff_powerlaw         
+    parameters: {K: 1.0e-3, index: -1.0, xc: 100.0}
+    priors:                      
+      K: [log, 1.0e-8, 1.0]
+      index: [uniform, -3.0, 0.5]
+      xc: [log, 10.0, 1000.0]
+
+
+rightascension:
+  default: 83.633
+declination:
+  default: 22.0145
+
+energyrange:
+  default: [30, 500]
+  emin: 20
+  emax: 500
+
+fitting:
+  n_channels: 20
+  n_live_points: 700
+  only_revolution: "1019"           #remove this line to use all revolutions!!!
+  only_size: 4
+  batch_size: 4                     #25 clusters -> 7 batches along time, null = one joint fit
+  max_clusters: null
+  rebin:
+    emin: 30
+    emax: 500
+    factor: 10
+
+data:
+  base_dir: "/mnt/x/New folder"
+
+output:
+  folder: "results_rev_1019_two"
+  overwrite: true
