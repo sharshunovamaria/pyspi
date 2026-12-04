@@ -38,8 +38,8 @@ def run_apidoc(app):
     better_apidoc.main(
         [
             "better-apidoc",
-            #"-t",
-            #str(DOCS / "_templates"),
+            # "-t",
+            # str(DOCS / "_templates"),
             "--force",
             "--no-toc",
             "--separate",
@@ -143,8 +143,8 @@ nbsphinx_execute_arguments = [
     "--InlineBackend.rc={'figure.dpi': 96}",
 ]
 
-from pygments.formatters import HtmlFormatter  # noqa: E402
-from pygments.styles import get_all_styles  # noqa: E402
+from pygments.formatters import HtmlFormatter
+from pygments.styles import get_all_styles
 
 path = os.path.join("_static", "pygments")
 if not os.path.isdir(path):
@@ -184,8 +184,8 @@ latex_documents = [
     (
         master_doc,
         "PySpi.tex",
-        u"PySpi Documentation",
-        u"Bjoern Biltzinger,  Dr. J. Michael Burgess & Thomas Siegert",
+        "PySpi Documentation",
+        "Bjoern Biltzinger,  Dr. J. Michael Burgess & Thomas Siegert",
         "manual",
     ),
 ]
@@ -194,7 +194,7 @@ latex_documents = [
 
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
-man_pages = [(master_doc, "PySpi", u"PySpi Documentation", [author], 1)]
+man_pages = [(master_doc, "PySpi", "PySpi Documentation", [author], 1)]
 
 # -- Options for Texinfo output -------------------------------------------
 
@@ -205,7 +205,7 @@ texinfo_documents = [
     (
         master_doc,
         "PySpi",
-        u"PySpi Documentation",
+        "PySpi Documentation",
         author,
         "PySpi",
         "One line description of project.",

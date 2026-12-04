@@ -10,13 +10,10 @@ def file_existing_and_readable(filename):
     sanitized_filename = sanitize_filename(filename)
 
     if os.path.exists(sanitized_filename):
-
         # Try to open it
 
         try:
-
             with open(sanitized_filename):
-
                 pass
 
             return True
@@ -33,13 +30,7 @@ def path_exists_and_is_directory(path):
     """
     sanitized_path = sanitize_filename(path, abspath=True)
 
-    if os.path.exists(sanitized_path):
-
-        if os.path.isdir(path):
-
-            return True
-
-    return False
+    return bool(os.path.exists(sanitized_path) and os.path.isdir(path))
 
 
 def sanitize_filename(filename, abspath=False):
@@ -53,7 +44,6 @@ def sanitize_filename(filename, abspath=False):
     sanitized = os.path.expandvars(os.path.expanduser(filename))
 
     if abspath:
-
         return os.path.abspath(sanitized)
 
     return sanitized
